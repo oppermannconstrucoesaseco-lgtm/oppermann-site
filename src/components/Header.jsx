@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import logoOppermann from "../assets/logo-oppermann.png";
+import logoOppermann from "../assets/logo-oppermann-v2.png";
 import { getWhatsAppUrl } from "../utils/links.js";
 import { company } from "../data/siteContent.js";
 
