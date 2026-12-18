@@ -14,7 +14,8 @@ export const company = {
   contactName: "Michel",
   phoneDisplay: "(41) 97402-0220",
   phoneNumber: "5541974020220",
-  regions: "Itapema, Balneário Camboriú, Porto Belo, Bombinhas, Itajaí e Navegantes"
+  regions: "Itapema, Balneário Camboriú, Porto Belo, Bombinhas, Itajaí e Navegantes",
+  instagram: "https://www.instagram.com/oppermann.construcao"
 };
 
 export const whatsappMessage =
