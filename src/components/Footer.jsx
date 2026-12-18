@@ -19,6 +19,8 @@ export function Footer() {
         <div>
           <span>CNPJ</span>
           <p>{company.cnpj}</p>
+          <span>CREA</span>
+          <p>{company.crea}</p>
           <span>Cidade-base</span>
           <p>{company.baseCity}</p>
         </div>
