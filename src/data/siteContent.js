@@ -7,6 +7,7 @@ export const company = {
   legalName: "OPPERMANN CONSTRUÇÃO A SECO LTDA",
   brandName: "OPPERMANN",
   cnpj: "53.591.754/0001-20",
+  crea: "CREA SC 236739-6",
   baseCity: "Itapema - SC",
   address: "Rua 286, 410, Meia Praia, Itapema/SC, CEP 88.220-000",
   shortAddress: "Rua 286, 410, Meia Praia, Itapema/SC",
