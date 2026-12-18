@@ -9,8 +9,8 @@ const navItems = [
   ["Portfólio", "/portfolio"],
   ["Diferenciais", "#diferenciais"],
   ["Projetos", "/projetos"],
-  ["Chalés A-Frame", "/chales-a-frame"],
-  ["Estudo técnico", "/estudo-drywall-alvenaria"],
+  ["Chalés A-Frame", "/chales-a-frame", "secondary"],
+  ["Estudo técnico", "/estudo-drywall-alvenaria", "secondary"],
   ["Contato", "#contato"]
 ];
 
@@ -47,8 +47,9 @@ export function Header() {
 
         {/* Nav desktop */}
         <nav className="site-nav" aria-label="Navegação principal">
-          {navItems.map(([label, href]) => (
+          {navItems.map(([label, href, type]) => (
             <a
+              className={type === "secondary" ? "nav-secondary" : undefined}
               aria-current={
                 (isPortfolioPage && href === "/portfolio") ||
                 (isProjetosPage && href === "/projetos") ||
