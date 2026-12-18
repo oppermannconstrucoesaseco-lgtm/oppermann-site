@@ -1,5 +1,13 @@
 import { company, services } from "../data/siteContent.js";
 
+const InstagramIcon = () => (
+  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" style={{ verticalAlign: "middle", marginRight: "5px" }}>
+    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+    <circle cx="12" cy="12" r="4"/>
+    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+  </svg>
+);
+
 export function Footer() {
   return (
     <footer className="site-footer">
@@ -26,6 +34,12 @@ export function Footer() {
         <div>
           <span>WhatsApp</span>
           <p>{company.phoneDisplay}</p>
+          <span style={{ marginTop: "16px", display: "block" }}>Instagram</span>
+          <p>
+            <a href={company.instagram} target="_blank" rel="noreferrer" style={{ color: "var(--color-gold)", textDecoration: "none" }}>
+              <InstagramIcon />@oppermann.construcao
+            </a>
+          </p>
           <span style={{ marginTop: "16px", display: "block" }}>Legal</span>
           <p style={{ display: "flex", flexDirection: "column", gap: "4px" }}>
             <a href="/trabalhe-conosco" style={{ color: "var(--color-muted)", textDecoration: "none", fontSize: "0.85rem" }}>Trabalhe Conosco</a>
