@@ -7,7 +7,7 @@ export const faqs = [
   {
     question: "Drywall é tão resistente quanto alvenaria?",
     answer:
-      "Sim. Quando executado corretamente, o drywall oferece resistência equivalente à alvenaria convencional, com vantagens adicionais: é mais leve, permite retrabalhos sem quebradeira, tem melhor desempenho acústico e térmico com isolamento, e sua execução é muito mais limpa e rápida."
+      "O drywall é resistente e seguro quando bem executado. Para TV, armários e bancadas, prevemos reforços dentro da parede. Ele não substitui paredes estruturais."
   },
   {
     question: "Quais são as vantagens do steel frame em relação à construção tradicional?",
