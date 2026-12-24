@@ -1,13 +1,6 @@
-import { useEffect } from "react";
 import { getWhatsAppUrl } from "../utils/links.js";
 
 export function NotFoundPage() {
-  useEffect(() => {
-    document.title = "Página não encontrada — Oppermann Construção a Seco";
-    const robots = document.querySelector('meta[name="robots"]');
-    if (robots) robots.setAttribute("content", "noindex, nofollow");
-  }, []);
-
   return (
     <main style={{
       minHeight: "100vh",

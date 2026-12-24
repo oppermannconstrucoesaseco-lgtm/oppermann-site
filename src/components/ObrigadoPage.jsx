@@ -1,19 +1,7 @@
-import { useEffect } from "react";
 import { getWhatsAppUrl } from "../utils/links.js";
 import "../styles/obrigado.css";
 
 export function ObrigadoPage() {
-  useEffect(() => {
-    document.title = "Solicitação recebida — Oppermann Construção a Seco";
-    const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) metaDesc.setAttribute("content", "");
-    // Impede indexação — página de conversão do Google Ads
-    let noindex = document.querySelector('meta[name="robots"]');
-    if (noindex) noindex.setAttribute("content", "noindex, nofollow");
-    const canonical = document.querySelector('link[rel="canonical"]');
-    if (canonical) canonical.removeAttribute("href");
-  }, []);
-
   return (
     <main className="obrigado-page">
       <div className="obrigado-inner">

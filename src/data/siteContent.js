@@ -1,7 +1,7 @@
-import servicoSteelFrame from "../assets/servico-steel-frame.jpg";
-import servicoDrywall from "../assets/servico-drywall.jpg";
-import servicoPintura from "../assets/servico-pintura.jpg";
-import obraPisoVinilico from "../assets/obra-piso-vinilico-06.jpg";
+import servicoSteelFrame from "../assets/servico-steel-frame.webp";
+import servicoDrywall from "../assets/servico-drywall.webp";
+import servicoPintura from "../assets/servico-pintura.webp";
+import obraPisoVinilico from "../assets/obra-piso-vinilico-06.webp";
 
 export const company = {
   legalName: "OPPERMANN CONSTRUÇÃO A SECO LTDA",
@@ -15,6 +15,7 @@ export const company = {
   contactName: "Michel",
   phoneDisplay: "(41) 97402-0220",
   phoneNumber: "5541974020220",
+  cities: ["Itapema", "Balneário Camboriú", "Porto Belo", "Bombinhas", "Itajaí", "Navegantes"],
   regions: "Itapema, Balneário Camboriú, Porto Belo, Bombinhas, Itajaí e Navegantes",
   instagram: "https://www.instagram.com/oppermann.construcao"
 };

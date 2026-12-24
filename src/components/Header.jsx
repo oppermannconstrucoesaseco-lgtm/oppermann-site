@@ -14,13 +14,12 @@ const navItems = [
   ["Contato", "#contato"]
 ];
 
-export function Header() {
+export function Header({ pathname }) {
   const [menuOpen, setMenuOpen] = useState(false);
-  const pathname = window.location.pathname.replace(/\/$/, "");
   const isPortfolioPage = pathname === "/portfolio";
   const isProjetosPage = pathname === "/projetos";
   const isChalesPage = pathname === "/chales-a-frame";
-  const isSubPage = pathname !== "" && pathname !== "/";
+  const isSubPage = pathname !== "/";
 
   // Fecha o menu ao pressionar ESC
   useEffect(() => {
