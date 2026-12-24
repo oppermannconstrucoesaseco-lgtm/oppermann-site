@@ -30,7 +30,7 @@ import allWertProjetoEstr from "../assets/projetos/all-wert/all-wert-projeto-est
 import allWertModelo3d from "../assets/projetos/all-wert/all-wert-modelo-3d-web.webp";
 import allWertLogo from "../assets/projetos/all-wert/all-wert-logo-sm.webp";
 
-const projetos = [
+export const projetos = [
   {
     id: "all-wert",
     cliente: "ALL WERT",
@@ -41,6 +41,7 @@ const projetos = [
     tipo: "Comercial",
     servicos: "Steel Frame · Laje Seca · Drywall",
     status: "Em execução",
+    capa: { src: allWertEquipe, alt: "Equipe Oppermann montando paredes de drywall na sede ALL WERT, Porto Belo" },
     fotos: [
       { src: allWertObraNoite, alt: "Equipe Oppermann executando a laje seca à noite — ALL WERT Porto Belo" },
       { src: allWertPiso, alt: "Piso da sede ALL WERT concluído — amplo galpão comercial em Porto Belo" },
@@ -61,12 +62,13 @@ const projetos = [
     id: "gt-home",
     cliente: "GT Home",
     logo: gtHomeLogo,
-    titulo: "Residencial — Torre La Citta",
+    titulo: "Torre La Citta",
     localizacao: "Balneário Camboriú / SC",
     area: null,
     tipo: "Residencial",
     servicos: "Forros em Drywall",
     status: "Em execução",
+    capa: { src: gtHomeFachada, alt: "Torre La Citta em Balneário Camboriú, obra da GT Home com forros da Oppermann" },
     fotos: [
       { src: gtHomeFachada, alt: "Torre residencial La Citta em Balneário Camboriú — GT Home" },
       { src: gtHomeForro01, alt: "Estrutura de forro drywall com instalações — GT Home La Citta" },
@@ -117,9 +119,9 @@ export function ProjetosPage() {
       <section className="projetos-hero">
         <div className="container projetos-hero-content">
           <span className="projetos-hero-eyebrow">Oppermann — Obras & Projetos</span>
-          <h1>Projetos em Andamento</h1>
+          <h1>Obras em Andamento</h1>
           <p>
-            Acompanhe os projetos que a Oppermann está executando. Transparência do projeto à entrega.
+            Acompanhe as obras que a Oppermann está executando e as entregas recentes.
           </p>
         </div>
       </section>
@@ -128,7 +130,7 @@ export function ProjetosPage() {
       <section className="projetos-lista container">
 
         {projetos.map((projeto) => (
-          <div key={projeto.id} className="projeto-card">
+          <div key={projeto.id} id={projeto.id} className="projeto-card">
 
             {/* Cabeçalho */}
             <div className="projeto-card-header">

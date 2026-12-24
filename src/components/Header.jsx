@@ -6,10 +6,10 @@ import { company } from "../data/siteContent.js";
 const navItems = [
   ["Quem somos", "#quem-somos"],
   ["Serviços", "#servicos"],
+  ["Obras em andamento", "/projetos"],
+  ["Chalés", "/chales-a-frame"],
   ["Portfólio", "/portfolio"],
-  ["Diferenciais", "#diferenciais"],
-  ["Projetos", "/projetos"],
-  ["Chalés A-Frame", "/chales-a-frame", "secondary"],
+  ["Diferenciais", "#diferenciais", "secondary"],
   ["Estudo técnico", "/estudo-drywall-alvenaria", "secondary"],
   ["Contato", "#contato"]
 ];

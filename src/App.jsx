@@ -1,5 +1,7 @@
 import { Header } from "./components/Header.jsx";
 import { Hero } from "./components/Hero.jsx";
+import { ObrasAndamento } from "./components/ObrasAndamento.jsx";
+import { ChalesDestaque } from "./components/ChalesDestaque.jsx";
 import { About } from "./components/About.jsx";
 import { Services } from "./components/Services.jsx";
 import { Differentials } from "./components/Differentials.jsx";
@@ -60,10 +62,12 @@ export default function App({ pathname: rawPathname }) {
       ) : pathname === "/" ? (
         <main>
           <Hero />
+          <ObrasAndamento />
           <About />
           <Stats />
           <Clients />
           <Services />
+          <ChalesDestaque />
           <Gallery />
           <BeforeAfter />
           <Differentials />
