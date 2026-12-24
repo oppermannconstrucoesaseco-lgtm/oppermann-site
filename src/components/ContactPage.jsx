@@ -101,6 +101,7 @@ export function ContactPage() {
               <select name="servico" defaultValue="" required>
                 <option value="" disabled>Selecione uma opção</option>
                 <option>Steel Frame</option>
+                <option>Chalé A-Frame</option>
                 <option>Drywall</option>
                 <option>Forros em Drywall</option>
                 <option>Forro Modular</option>

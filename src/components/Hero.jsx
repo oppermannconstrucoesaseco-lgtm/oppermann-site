@@ -20,8 +20,8 @@ export function Hero() {
           <a className="btn btn-primary" href="#contato">
             Solicitar orçamento
           </a>
-          <a className="btn btn-secondary" href="/portfolio#portfolio-completo">
-            Ver portfólio completo
+          <a className="btn btn-secondary" href="#obras-em-andamento">
+            Ver obras em andamento
           </a>
           <a className="btn btn-secondary" href={getWhatsAppUrl()} target="_blank" rel="noreferrer">
             Falar no WhatsApp

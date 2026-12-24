@@ -39,6 +39,8 @@ O Vercel serve os arquivos com `cleanUrls`; não há rewrite para `index.html`, 
 
 ### Conteúdo centralizado — `src/data/siteContent.js`
 
+As obras exibidas em `/projetos` ficam no array `projetos` de `ProjetosPage.jsx`; as com `status: "Em execução"` (exigem `capa`) aparecem automaticamente na home.
+
 Todos os dados da empresa ficam aqui: razão social, CNPJ, endereço, telefone/WhatsApp, e-mail, regiões atendidas, descrição dos serviços, diferenciais e itens da galeria. **Este é o único lugar para alterar conteúdo textual do site.** Os componentes e os utilitários de links importam tudo daqui.
 
 `src/utils/links.js` expõe `getWhatsAppUrl(mensagem?)` e `getMailToUrl()`, construídos a partir do `siteContent.js`. Sempre use essas funções — nunca escreva número de telefone ou e-mail diretamente nos componentes.
