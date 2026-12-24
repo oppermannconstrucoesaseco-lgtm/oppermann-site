@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { company } from "../data/siteContent.js";
 import { getWhatsAppUrl, getMailToUrl } from "../utils/links.js";
 import "../styles/trabalhe.css";
@@ -18,14 +18,6 @@ const cargos = [
 
 export function TrabalhePage() {
   const [formMessage, setFormMessage] = useState("");
-
-  useEffect(() => {
-    document.title = "Trabalhe Conosco | Oppermann Construção a Seco";
-    const meta = document.querySelector('meta[name="description"]');
-    if (meta) meta.setAttribute("content", "Faça parte do time Oppermann. Envie seu currículo e cadastre seu interesse em trabalhar conosco em obras de steel frame, drywall, pintura e revestimentos.");
-    const canonical = document.querySelector('link[rel="canonical"]');
-    if (canonical) canonical.setAttribute("href", "https://oppermannsteel.com.br/trabalhe-conosco");
-  }, []);
 
   function handleSubmit(event) {
     event.preventDefault();

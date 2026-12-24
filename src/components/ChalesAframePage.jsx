@@ -2,10 +2,10 @@ import { useEffect, useState } from "react";
 import { getWhatsAppUrl } from "../utils/links.js";
 import "../styles/chales-aframe.css";
 
-import chaleCover from "../assets/chales-aframe/chale-aframe-cover.jpg";
-import chaleProjeto from "../assets/chales-aframe/chale-aframe-projeto.jpg";
-import chaleExecucao from "../assets/chales-aframe/chale-aframe-execucao.jpg";
-import chaleEntrega from "../assets/chales-aframe/chale-aframe-entrega.jpg";
+import chaleCover from "../assets/chales-aframe/chale-aframe-cover.webp";
+import chaleProjeto from "../assets/chales-aframe/chale-aframe-projeto.webp";
+import chaleExecucao from "../assets/chales-aframe/chale-aframe-execucao.webp";
+import chaleEntrega from "../assets/chales-aframe/chale-aframe-entrega.webp";
 
 const etapas = [
   {
@@ -36,14 +36,6 @@ const etapas = [
 
 export function ChalesAframePage() {
   const [lightbox, setLightbox] = useState(null);
-
-  useEffect(() => {
-    document.title = "Chalés A-Frame em Steel Frame | Oppermann — Itapema e Região";
-    const meta = document.querySelector('meta[name="description"]');
-    if (meta) meta.setAttribute("content", "A Oppermann projeta e constrói chalés A-Frame em Light Steel Frame. Do projeto à entrega das chaves, com precisão e acabamento de alto padrão em SC.");
-    const canonical = document.querySelector('link[rel="canonical"]');
-    if (canonical) canonical.setAttribute("href", "https://oppermannsteel.com.br/chales-a-frame");
-  }, []);
 
   useEffect(() => {
     const fechar = (e) => { if (e.key === "Escape") setLightbox(null); };

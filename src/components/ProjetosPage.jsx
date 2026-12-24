@@ -2,33 +2,33 @@ import { useEffect, useState } from "react";
 import { getWhatsAppUrl } from "../utils/links.js";
 import "../styles/projetos.css";
 
-import bombinhasCoberturaMetal from "../assets/projetos/bombinhas-cobertura/bombinhas-cobertura-metal.jpg";
-import bombinhasEstr01 from "../assets/projetos/bombinhas-cobertura/bombinhas-estrutura-01.jpg";
-import bombinhasEstr02 from "../assets/projetos/bombinhas-cobertura/bombinhas-estrutura-02.jpg";
-import bombinhasEstr03 from "../assets/projetos/bombinhas-cobertura/bombinhas-estrutura-03.jpg";
-import bombinhasForro01 from "../assets/projetos/bombinhas-cobertura/bombinhas-forro-drywall-01.jpg";
-import bombinhasForro02 from "../assets/projetos/bombinhas-cobertura/bombinhas-forro-drywall-02.jpg";
-import bombinhasObra01 from "../assets/projetos/bombinhas-cobertura/bombinhas-obra-01.jpg";
-import bombinhasObraNoite from "../assets/projetos/bombinhas-cobertura/bombinhas-obra-noite.jpg";
+import bombinhasCoberturaMetal from "../assets/projetos/bombinhas-cobertura/bombinhas-cobertura-metal.webp";
+import bombinhasEstr01 from "../assets/projetos/bombinhas-cobertura/bombinhas-estrutura-01.webp";
+import bombinhasEstr02 from "../assets/projetos/bombinhas-cobertura/bombinhas-estrutura-02.webp";
+import bombinhasEstr03 from "../assets/projetos/bombinhas-cobertura/bombinhas-estrutura-03.webp";
+import bombinhasForro01 from "../assets/projetos/bombinhas-cobertura/bombinhas-forro-drywall-01.webp";
+import bombinhasForro02 from "../assets/projetos/bombinhas-cobertura/bombinhas-forro-drywall-02.webp";
+import bombinhasObra01 from "../assets/projetos/bombinhas-cobertura/bombinhas-obra-01.webp";
+import bombinhasObraNoite from "../assets/projetos/bombinhas-cobertura/bombinhas-obra-noite.webp";
 
-import gtHomeLogo from "../assets/projetos/gt-home/gt-home-logo-sm.png";
-import gtHomeFachada from "../assets/projetos/gt-home/gt-home-fachada.jpg";
-import gtHomeForro01 from "../assets/projetos/gt-home/gt-home-forro-01.jpg";
-import gtHomeForro02 from "../assets/projetos/gt-home/gt-home-forro-02.jpg";
-import gtHomeDrywall01 from "../assets/projetos/gt-home/gt-home-drywall-01.jpg";
-import gtHomeDrywall02 from "../assets/projetos/gt-home/gt-home-drywall-02.jpg";
+import gtHomeLogo from "../assets/projetos/gt-home/gt-home-logo-sm.webp";
+import gtHomeFachada from "../assets/projetos/gt-home/gt-home-fachada.webp";
+import gtHomeForro01 from "../assets/projetos/gt-home/gt-home-forro-01.webp";
+import gtHomeForro02 from "../assets/projetos/gt-home/gt-home-forro-02.webp";
+import gtHomeDrywall01 from "../assets/projetos/gt-home/gt-home-drywall-01.webp";
+import gtHomeDrywall02 from "../assets/projetos/gt-home/gt-home-drywall-02.webp";
 
-import allWertLaje01 from "../assets/projetos/all-wert/all-wert-laje-01.jpg";
-import allWertLaje02 from "../assets/projetos/all-wert/all-wert-laje-02.jpg";
-import allWertObraNoite from "../assets/projetos/all-wert/all-wert-obra-noite-web.jpg";
-import allWertPiso from "../assets/projetos/all-wert/all-wert-piso-concluido-web.jpg";
-import allWertTubulacao from "../assets/projetos/all-wert/all-wert-tubulacao.jpg";
-import allWertDrywall01 from "../assets/projetos/all-wert/all-wert-drywall-01.jpg";
-import allWertDrywall02 from "../assets/projetos/all-wert/all-wert-drywall-02.jpg";
-import allWertEquipe from "../assets/projetos/all-wert/all-wert-equipe.jpg";
-import allWertProjetoEstr from "../assets/projetos/all-wert/all-wert-projeto-estrutural.jpg";
-import allWertModelo3d from "../assets/projetos/all-wert/all-wert-modelo-3d-web.jpg";
-import allWertLogo from "../assets/projetos/all-wert/all-wert-logo-sm.png";
+import allWertLaje01 from "../assets/projetos/all-wert/all-wert-laje-01.webp";
+import allWertLaje02 from "../assets/projetos/all-wert/all-wert-laje-02.webp";
+import allWertObraNoite from "../assets/projetos/all-wert/all-wert-obra-noite-web.webp";
+import allWertPiso from "../assets/projetos/all-wert/all-wert-piso-concluido-web.webp";
+import allWertTubulacao from "../assets/projetos/all-wert/all-wert-tubulacao.webp";
+import allWertDrywall01 from "../assets/projetos/all-wert/all-wert-drywall-01.webp";
+import allWertDrywall02 from "../assets/projetos/all-wert/all-wert-drywall-02.webp";
+import allWertEquipe from "../assets/projetos/all-wert/all-wert-equipe.webp";
+import allWertProjetoEstr from "../assets/projetos/all-wert/all-wert-projeto-estrutural.webp";
+import allWertModelo3d from "../assets/projetos/all-wert/all-wert-modelo-3d-web.webp";
+import allWertLogo from "../assets/projetos/all-wert/all-wert-logo-sm.webp";
 
 const projetos = [
   {
@@ -104,14 +104,6 @@ const projetos = [
 
 export function ProjetosPage() {
   const [lightbox, setLightbox] = useState(null);
-
-  useEffect(() => {
-    document.title = "Projetos em Andamento | Oppermann Construção a Seco";
-    const meta = document.querySelector('meta[name="description"]');
-    if (meta) meta.setAttribute("content", "Acompanhe os projetos que a Oppermann está executando. Steel Frame, Laje Seca, Drywall e Pintura em Porto Belo, Balneário Camboriú e região.");
-    const canonical = document.querySelector('link[rel="canonical"]');
-    if (canonical) canonical.setAttribute("href", "https://oppermannsteel.com.br/projetos");
-  }, []);
 
   useEffect(() => {
     const fechar = (e) => { if (e.key === "Escape") setLightbox(null); };

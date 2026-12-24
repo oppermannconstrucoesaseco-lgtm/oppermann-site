@@ -1,106 +1,140 @@
-import { useEffect } from "react";
 import { company } from "../data/siteContent.js";
 import { getWhatsAppUrl } from "../utils/links.js";
+import { Faq } from "./Faq.jsx";
 import "../styles/service-seo.css";
-import drywallImage from "../assets/servico-drywall.jpg";
-import steelFrameImage from "../assets/servico-steel-frame.jpg";
-import forroModularImage from "../assets/obra-forro-modular-01.jpg";
-import pisoViniloImage from "../assets/obra-piso-vinilico-01.jpg";
+import drywallImage from "../assets/servico-drywall.webp";
+import steelFrameImage from "../assets/servico-steel-frame.webp";
+import forroModularImage from "../assets/obra-forro-modular-01.webp";
+import pisoViniloImage from "../assets/obra-piso-vinilico-01.webp";
 
 // Galeria Revestimentos
-import revGaleria01 from "../assets/rev-galeria-01.jpg";
-import revGaleria02 from "../assets/rev-galeria-02.jpg";
-import revGaleria03 from "../assets/rev-galeria-03.jpg";
-import revGaleria04 from "../assets/rev-galeria-04.jpg";
-import revGaleria05 from "../assets/rev-galeria-05.jpg";
-import revGaleria06 from "../assets/rev-galeria-06.jpg";
-import revGaleria07 from "../assets/rev-galeria-07.jpg";
-import revGaleria08 from "../assets/rev-galeria-08.jpg";
+import revGaleria01 from "../assets/rev-galeria-01.webp";
+import revGaleria02 from "../assets/rev-galeria-02.webp";
+import revGaleria03 from "../assets/rev-galeria-03.webp";
+import revGaleria04 from "../assets/rev-galeria-04.webp";
+import revGaleria05 from "../assets/rev-galeria-05.webp";
+import revGaleria06 from "../assets/rev-galeria-06.webp";
+import revGaleria07 from "../assets/rev-galeria-07.webp";
+import revGaleria08 from "../assets/rev-galeria-08.webp";
 
 // Galeria Pintura
-import pinGaleria01 from "../assets/pin-galeria-01.jpg";
-import pinGaleria02 from "../assets/pin-galeria-02.jpg";
-import pinGaleria03 from "../assets/pin-galeria-03.jpg";
-import pinGaleria04 from "../assets/pin-galeria-04.jpg";
-import pinGaleria05 from "../assets/pin-galeria-05.jpg";
-import pinGaleria06 from "../assets/pin-galeria-06.jpg";
-import pinGaleria07 from "../assets/pin-galeria-07.jpg";
-import pinGaleria08 from "../assets/pin-galeria-08.jpg";
-import pinGaleria09 from "../assets/pin-galeria-09.jpg";
-import pinGaleria10 from "../assets/pin-galeria-10.jpg";
-import pinGaleria11 from "../assets/pin-galeria-11.jpg";
-import pinGaleria12 from "../assets/pin-galeria-12.jpg";
-import pinGaleria13 from "../assets/pin-galeria-13.jpg";
-import pinGaleria14 from "../assets/pin-galeria-14.jpg";
-import pinGaleria15 from "../assets/pin-galeria-15.jpg";
+import pinGaleria01 from "../assets/pin-galeria-01.webp";
+import pinGaleria02 from "../assets/pin-galeria-02.webp";
+import pinGaleria03 from "../assets/pin-galeria-03.webp";
+import pinGaleria04 from "../assets/pin-galeria-04.webp";
+import pinGaleria05 from "../assets/pin-galeria-05.webp";
+import pinGaleria06 from "../assets/pin-galeria-06.webp";
+import pinGaleria07 from "../assets/pin-galeria-07.webp";
+import pinGaleria08 from "../assets/pin-galeria-08.webp";
+import pinGaleria09 from "../assets/pin-galeria-09.webp";
+import pinGaleria10 from "../assets/pin-galeria-10.webp";
+import pinGaleria11 from "../assets/pin-galeria-11.webp";
+import pinGaleria12 from "../assets/pin-galeria-12.webp";
+import pinGaleria13 from "../assets/pin-galeria-13.webp";
+import pinGaleria14 from "../assets/pin-galeria-14.webp";
+import pinGaleria15 from "../assets/pin-galeria-15.webp";
 
 // Galeria Piso Vinílico
-import pvGaleria01 from "../assets/pv-galeria-01.png";
-import pvGaleria02 from "../assets/pv-galeria-02.png";
-import pvGaleria03 from "../assets/pv-galeria-03.png";
-import pvGaleria04 from "../assets/pv-galeria-04.png";
-import pvGaleria05 from "../assets/pv-galeria-05.png";
-import pvGaleria06 from "../assets/pv-galeria-06.png";
+import pvGaleria01 from "../assets/pv-galeria-01.webp";
+import pvGaleria02 from "../assets/pv-galeria-02.webp";
+import pvGaleria03 from "../assets/pv-galeria-03.webp";
+import pvGaleria04 from "../assets/pv-galeria-04.webp";
+import pvGaleria05 from "../assets/pv-galeria-05.webp";
+import pvGaleria06 from "../assets/pv-galeria-06.webp";
 
 // Galeria Forro Modular
-import fmGaleria01 from "../assets/fm-galeria-01.png";
-import fmGaleria02 from "../assets/fm-galeria-02.png";
-import fmGaleria03 from "../assets/fm-galeria-03.png";
-import fmGaleria04 from "../assets/fm-galeria-04.jpg";
-import fmGaleria05 from "../assets/fm-galeria-05.jpg";
-import fmGaleria06 from "../assets/fm-galeria-06.jpg";
-import fmGaleria07 from "../assets/fm-galeria-07.jpg";
-import fmGaleria08 from "../assets/fm-galeria-08.jpg";
-import fmGaleria09 from "../assets/fm-galeria-09.jpg";
-import fmGaleria10 from "../assets/fm-galeria-10.jpg";
+import fmGaleria01 from "../assets/fm-galeria-01.webp";
+import fmGaleria02 from "../assets/fm-galeria-02.webp";
+import fmGaleria03 from "../assets/fm-galeria-03.webp";
+import fmGaleria04 from "../assets/fm-galeria-04.webp";
+import fmGaleria05 from "../assets/fm-galeria-05.webp";
+import fmGaleria06 from "../assets/fm-galeria-06.webp";
+import fmGaleria07 from "../assets/fm-galeria-07.webp";
+import fmGaleria08 from "../assets/fm-galeria-08.webp";
+import fmGaleria09 from "../assets/fm-galeria-09.webp";
+import fmGaleria10 from "../assets/fm-galeria-10.webp";
 
 // Galeria Forro Drywall
-import forroDw01 from "../assets/forro-dw-01.png";
-import forroDw02 from "../assets/forro-dw-02.png";
-import forroDw03 from "../assets/forro-dw-03.png";
+import forroDw01 from "../assets/forro-dw-01.webp";
+import forroDw02 from "../assets/forro-dw-02.webp";
+import forroDw03 from "../assets/forro-dw-03.webp";
 
 // Galeria Drywall
-import dwEstrutura01 from "../assets/dw-estrutura-01.jpg";
-import dwEstrutura02 from "../assets/dw-estrutura-02.jpg";
-import dwEstrutura03 from "../assets/dw-estrutura-03.jpg";
-import dwEstrutura04 from "../assets/dw-estrutura-04.jpg";
-import dwEstrutura05 from "../assets/dw-estrutura-05.jpg";
-import dwCorredor01 from "../assets/dw-corredor-01.jpg";
-import dwCorredor02 from "../assets/dw-corredor-02.jpg";
-import dwCorredor03 from "../assets/dw-corredor-03.jpg";
-import dwPainel01 from "../assets/dw-painel-01.jpg";
-import dwPainel02 from "../assets/dw-painel-02.jpg";
-import dwPainel03 from "../assets/dw-painel-03.jpg";
-import dwPainel04 from "../assets/dw-painel-04.jpg";
-import dwIsolamento01 from "../assets/dw-isolamento-01.jpg";
+import dwEstrutura01 from "../assets/dw-estrutura-01.webp";
+import dwEstrutura02 from "../assets/dw-estrutura-02.webp";
+import dwEstrutura03 from "../assets/dw-estrutura-03.webp";
+import dwEstrutura04 from "../assets/dw-estrutura-04.webp";
+import dwEstrutura05 from "../assets/dw-estrutura-05.webp";
+import dwCorredor01 from "../assets/dw-corredor-01.webp";
+import dwCorredor02 from "../assets/dw-corredor-02.webp";
+import dwCorredor03 from "../assets/dw-corredor-03.webp";
+import dwPainel01 from "../assets/dw-painel-01.webp";
+import dwPainel02 from "../assets/dw-painel-02.webp";
+import dwPainel03 from "../assets/dw-painel-03.webp";
+import dwPainel04 from "../assets/dw-painel-04.webp";
+import dwIsolamento01 from "../assets/dw-isolamento-01.webp";
 
 // Projeto Estrutural — pranchas técnicas
-import projEstCapa from "../assets/proj-est-capa.png";
-import projEstA02 from "../assets/proj-est-a02-vigas.png";
-import projEstA03 from "../assets/proj-est-a03-laje.png";
-import projEstA04 from "../assets/proj-est-a04-escada.png";
+import projEstCapa from "../assets/proj-est-capa.webp";
+import projEstA02 from "../assets/proj-est-a02-vigas.webp";
+import projEstA03 from "../assets/proj-est-a03-laje.webp";
+import projEstA04 from "../assets/proj-est-a04-escada.webp";
 
 // Galeria Steel Frame
-import sfGaleria01 from "../assets/sf-galeria-01.png";
-import sfGaleria02 from "../assets/sf-galeria-02.png";
-import sfGaleria03 from "../assets/sf-galeria-03.png";
-import sfGaleria04 from "../assets/sf-galeria-04.png";
-import sfGaleria05 from "../assets/sf-galeria-05.png";
-import sfGaleria06 from "../assets/sf-galeria-06.png";
-import sfGaleria07 from "../assets/sf-galeria-07.png";
-import sfGaleria08 from "../assets/sf-galeria-08.png";
-import sfGaleria09 from "../assets/sf-galeria-09.png";
-import sfGaleria10 from "../assets/sf-galeria-10.png";
-import sfGaleria11 from "../assets/sf-galeria-11.png";
-import sfGaleria12 from "../assets/sf-galeria-12.png";
-import sfGaleria13 from "../assets/sf-galeria-13.png";
-import sfGaleria14 from "../assets/sf-galeria-14.png";
-import sfGaleria15 from "../assets/sf-galeria-15.png";
-import sfGaleria16 from "../assets/sf-galeria-16.png";
-import sfGaleria17 from "../assets/sf-galeria-17.png";
+import sfGaleria01 from "../assets/sf-galeria-01.webp";
+import sfGaleria02 from "../assets/sf-galeria-02.webp";
+import sfGaleria03 from "../assets/sf-galeria-03.webp";
+import sfGaleria04 from "../assets/sf-galeria-04.webp";
+import sfGaleria05 from "../assets/sf-galeria-05.webp";
+import sfGaleria06 from "../assets/sf-galeria-06.webp";
+import sfGaleria07 from "../assets/sf-galeria-07.webp";
+import sfGaleria08 from "../assets/sf-galeria-08.webp";
+import sfGaleria09 from "../assets/sf-galeria-09.webp";
+import sfGaleria10 from "../assets/sf-galeria-10.webp";
+import sfGaleria11 from "../assets/sf-galeria-11.webp";
+import sfGaleria12 from "../assets/sf-galeria-12.webp";
+import sfGaleria13 from "../assets/sf-galeria-13.webp";
+import sfGaleria14 from "../assets/sf-galeria-14.webp";
+import sfGaleria15 from "../assets/sf-galeria-15.webp";
+import sfGaleria16 from "../assets/sf-galeria-16.webp";
+import sfGaleria17 from "../assets/sf-galeria-17.webp";
 
-const servicePages = {
+// Obras por cidade
+import gtFachada from "../assets/projetos/gt-home/gt-home-fachada.webp";
+import gtForro01 from "../assets/projetos/gt-home/gt-home-forro-01.webp";
+import gtForro02 from "../assets/projetos/gt-home/gt-home-forro-02.webp";
+import gtDrywall01 from "../assets/projetos/gt-home/gt-home-drywall-01.webp";
+import gtDrywall02 from "../assets/projetos/gt-home/gt-home-drywall-02.webp";
+import wertLaje01 from "../assets/projetos/all-wert/all-wert-laje-01.webp";
+import wertPiso from "../assets/projetos/all-wert/all-wert-piso-concluido-web.webp";
+import wertDrywall01 from "../assets/projetos/all-wert/all-wert-drywall-01.webp";
+import wertEquipe from "../assets/projetos/all-wert/all-wert-equipe.webp";
+import bombCobertura from "../assets/projetos/bombinhas-cobertura/bombinhas-cobertura-metal.webp";
+import bombEstrutura02 from "../assets/projetos/bombinhas-cobertura/bombinhas-estrutura-02.webp";
+import bombEstrutura03 from "../assets/projetos/bombinhas-cobertura/bombinhas-estrutura-03.webp";
+import bombForro01 from "../assets/projetos/bombinhas-cobertura/bombinhas-forro-drywall-01.webp";
+
+export const servicePages = {
   "/drywall-itapema": {
+    seoTitle: "Drywall em Itapema e Balneário Camboriú | OPPERMANN",
+    faq: [
+      {
+        question: "Qual chapa de drywall usar em banheiro e cozinha?",
+        answer: "Em áreas úmidas usamos a chapa RU (resistente à umidade, de cor verde), com impermeabilização e revestimento adequados nas áreas molhadas, como o box. Em ambientes secos a chapa padrão é a ST, e em locais com exigência de proteção contra fogo usa-se a RF."
+      },
+      {
+        question: "Posso pendurar TV, armário ou bancada em parede de drywall?",
+        answer: "Sim, desde que o ponto de fixação seja previsto. Para cargas maiores instalamos reforços dentro da parede antes do fechamento, por isso é importante informar no projeto onde ficarão TV, armários e bancadas."
+      },
+      {
+        question: "Drywall isola o som?",
+        answer: "O desempenho acústico depende da composição: número de chapas, tipo de perfil e uso de lã mineral no interior da parede. Definimos a composição conforme a necessidade de cada ambiente."
+      },
+      {
+        question: "O que preciso enviar para receber um orçamento?",
+        answer: "Envie pelo WhatsApp a planta ou as medidas, fotos do local, a cidade da obra e o prazo desejado. Com isso já conseguimos orientar os próximos passos e agendar a visita técnica."
+      }
+    ],
     eyebrow: "Drywall em Itapema",
     title: "Drywall em Itapema com execução técnica e acabamento de alto padrão",
     estudo: {
@@ -110,7 +144,6 @@ const servicePages = {
     description:
       "A OPPERMANN Construção a Seco executa paredes, forros, fechamentos e soluções em drywall para obras residenciais, comerciais e corporativas em Itapema e região.",
     image: drywallImage,
-    keywords: "drywall em Itapema, parede de drywall, forro de drywall, empresa de drywall em Itapema",
     intro:
       "O drywall é uma solução moderna para quem busca rapidez, limpeza, precisão e acabamento superior. Atuamos com montagem técnica, estruturação correta, chapeamento alinhado e preparação adequada para pintura e acabamento final.",
     benefits: [
@@ -144,12 +177,30 @@ const servicePages = {
     ]
   },
   "/steel-frame-itapema": {
+    seoTitle: "Steel Frame em Itapema e Balneário Camboriú | OPPERMANN",
+    faq: [
+      {
+        question: "Steel frame serve para obra perto do mar?",
+        answer: "Sim. Os perfis são de aço galvanizado, e em região litorânea a especificação do revestimento de zinco, das fixações e das barreiras contra umidade precisa considerar a maresia. Esses pontos são definidos ainda no projeto."
+      },
+      {
+        question: "Dá para ampliar uma casa de alvenaria com steel frame?",
+        answer: "Sim. Por ser uma estrutura leve, o steel frame é muito usado em ampliações, coberturas e segundos pavimentos. Antes é necessário avaliar a estrutura e a fundação existentes."
+      },
+      {
+        question: "O que é laje seca?",
+        answer: "É um piso estrutural montado com vigas de aço galvanizado e placas, sem concretagem convencional. Reduz peso e tempo de cura e permite passar instalações por dentro da estrutura."
+      },
+      {
+        question: "A Oppermann faz o projeto ou só a execução?",
+        answer: "Fazemos as duas etapas: projeto com cálculo estrutural, compatibilização e pranchas técnicas, e a execução em obra. Também executamos a partir de projeto fornecido pelo cliente."
+      }
+    ],
     eyebrow: "Steel Frame em Itapema",
     title: "Steel Frame em Itapema para obras rápidas, precisas e modernas",
     description:
       "Construção em steel frame com planejamento, montagem técnica e execução profissional para obras residenciais e comerciais em Itapema e região.",
     image: steelFrameImage,
-    keywords: "steel frame em Itapema, construção em steel frame, estrutura steel frame Itapema, construção a seco",
     intro:
       "O steel frame é um sistema construtivo industrializado, leve e de alta precisão. Ele permite obras mais rápidas, organizadas e com excelente desempenho quando executado com planejamento técnico e mão de obra especializada.",
     benefits: [
@@ -187,12 +238,12 @@ const servicePages = {
     ]
   },
   "/construcao-a-seco-itapema": {
+    seoTitle: "Construção a Seco em Itapema e Região | OPPERMANN",
     eyebrow: "Construção a seco em Itapema",
     title: "Construção a seco em Itapema com drywall, steel frame e acabamento premium",
     description:
       "Soluções completas em construção a seco para obras modernas, limpas e eficientes em Itapema, Balneário Camboriú e região.",
     image: revGaleria04,
-    keywords: "construção a seco em Itapema, obras a seco, drywall e steel frame, construção moderna Itapema",
     intro:
       "A construção a seco une produtividade, precisão e organização de obra. Na Oppermann, aplicamos sistemas como drywall, steel frame, forros, revestimentos e pintura para entregar ambientes modernos e bem executados.",
     benefits: [
@@ -221,12 +272,12 @@ const servicePages = {
     ]
   },
   "/pintura-premium-itapema": {
+    seoTitle: "Pintura Residencial e Comercial em Itapema | OPPERMANN",
     eyebrow: "Pintura premium em Itapema",
     title: "Pintura premium em Itapema com preparo correto e acabamento superior",
     description:
       "Serviços de pintura interna e externa com preparação de superfície, massa, selador e acabamento de alto padrão em Itapema e região.",
     image: pinGaleria06,
-    keywords: "pintura premium em Itapema, pintura residencial Itapema, pintura interna e externa, acabamento premium",
     intro:
       "A pintura é a etapa que revela a qualidade final da obra. Por isso, trabalhamos com preparação correta da superfície, proteção dos ambientes, aplicação técnica e acabamento uniforme.",
     benefits: [
@@ -262,12 +313,12 @@ const servicePages = {
     ]
   },
   "/forro-drywall-itapema": {
+    seoTitle: "Forro de Drywall em Itapema e Balneário Camboriú | OPPERMANN",
     eyebrow: "Forro de drywall em Itapema",
     title: "Forro de drywall em Itapema com nivelamento, precisão e acabamento premium",
     description:
       "Execução de forros em drywall para residências, apartamentos, salas comerciais e obras corporativas em Itapema e região.",
     image: forroDw03,
-    keywords: "forro de drywall em Itapema, forro drywall Itapema, forro de gesso acartonado, cortineiro drywall",
     intro:
       "O forro em drywall permite acabamento moderno, integração com iluminação, cortineiros, sancas e soluções técnicas para ambientes residenciais e comerciais.",
     benefits: [
@@ -291,12 +342,12 @@ const servicePages = {
     ]
   },
   "/forro-modular-itapema": {
+    seoTitle: "Forro Modular em Itapema e Região | OPPERMANN",
     eyebrow: "Forro Modular em Itapema",
     title: "Forro Modular em Itapema com acabamento de alto padrão para ambientes modernos",
     description:
       "Instalação de forro modular para ambientes comerciais e residenciais em Itapema e região. Execução técnica, nivelamento preciso e acabamento superior.",
     image: fmGaleria03,
-    keywords: "forro modular em Itapema, forro modular Itapema, forro modular comercial, instalação forro modular",
     intro:
       "O forro modular é a solução ideal para ambientes comerciais, corporativos e residenciais que exigem acabamento refinado, facilidade de manutenção e visual moderno. A Oppermann executa com alinhamento técnico e resultado de alto padrão.",
     benefits: [
@@ -327,12 +378,12 @@ const servicePages = {
     ]
   },
   "/piso-vinilico-itapema": {
+    seoTitle: "Piso Vinílico em Itapema: Instalação | OPPERMANN",
     eyebrow: "Piso Vinílico em Itapema",
     title: "Piso Vinílico em Itapema com instalação técnica e acabamento de alto padrão",
     description:
       "Instalação de piso vinílico para ambientes residenciais e comerciais em Itapema e região. Execução limpa, rápida e com resultado elegante.",
     image: pvGaleria01,
-    keywords: "piso vinílico em Itapema, instalação piso vinílico Itapema, piso vinílico residencial, piso vinílico comercial Itapema",
     intro:
       "O piso vinílico combina estética, praticidade e durabilidade. Com acabamento que imita madeira e outros materiais nobres, é ideal para quem busca resultado elegante com instalação limpa e rápida. A Oppermann instala com alinhamento preciso e acabamento superior.",
     benefits: [
@@ -359,12 +410,12 @@ const servicePages = {
     ]
   },
   "/projeto-estrutural-itapema": {
+    seoTitle: "Projeto Estrutural em Steel Frame em Itapema | OPPERMANN",
     eyebrow: "Projeto Estrutural Steel Frame em Itapema",
     title: "Projeto, cálculo estrutural e compatibilização de Steel Frame em Itapema",
     description:
       "A Oppermann realiza o projeto completo de Steel Frame: cálculo estrutural, compatibilização entre sistemas, pranchas técnicas detalhadas e memorial de cálculo para obras em Itapema, Bombinhas, Balneário Camboriú e região.",
     image: projEstCapa,
-    keywords: "projeto steel frame Itapema, cálculo estrutural steel frame, compatibilização de projetos, pranchas técnicas steel frame, projeto estrutural Itapema",
     intro:
       "Além da execução, a Oppermann oferece o projeto completo de Steel Frame — do cálculo estrutural à compatibilização entre sistemas. Desenvolvemos projetos com precisão técnica, pranchas detalhadas e memorial de cálculo, entregando ao cliente um projeto pronto para aprovação e execução.",
     benefits: [
@@ -387,6 +438,97 @@ const servicePages = {
       { src: projEstA03,   alt: "Prancha A03 — Planta de Locação de Laje, ESC 1/40" },
       { src: projEstA04,   alt: "Prancha A04 — Planta de Locação de Escada com isométricas" },
     ]
+  },
+  "/drywall-balneario-camboriu": {
+    seoTitle: "Drywall em Balneário Camboriú: Forros e Paredes | OPPERMANN",
+    eyebrow: "Drywall em Balneário Camboriú",
+    city: "Balneário Camboriú",
+    title: "Drywall em Balneário Camboriú para torres e apartamentos de alto padrão",
+    description:
+      "Forros e paredes em drywall em Balneário Camboriú para construtoras e apartamentos de alto padrão. A OPPERMANN atua na Torre La Citta, da GT Home.",
+    image: gtFachada,
+    intro:
+      "Em Balneário Camboriú, a Oppermann executa os forros em drywall da Torre La Citta, da GT Home. Obra vertical exige equipe organizada, logística por pavimento e compatibilização com elétrica, hidráulica e ar-condicionado antes do fechamento.",
+    benefits: [
+      "Experiência em torre residencial de alto padrão",
+      "Compatibilização do forro com as instalações antes do fechamento",
+      "Execução organizada por pavimento e por apartamento",
+      "Atendimento a construtoras, arquitetos e proprietários",
+      "Base em Itapema, com deslocamento rápido até a obra"
+    ],
+    services: [
+      "Forros em drywall, sancas e cortineiros",
+      "Paredes e divisórias em drywall",
+      "Forros modulares para lojas e escritórios",
+      "Pintura e acabamento final",
+      "Reforma de apartamentos com construção a seco"
+    ],
+    gallery: [
+      { src: gtForro01, alt: "Estrutura de forro em drywall com instalações na Torre La Citta, Balneário Camboriú" },
+      { src: gtForro02, alt: "Forro em drywall com tubulações integradas na Torre La Citta" },
+      { src: gtDrywall01, alt: "Forro em drywall em apartamento com vista de Balneário Camboriú" },
+      { src: gtDrywall02, alt: "Forro em drywall em apartamento de alto padrão em Balneário Camboriú" }
+    ]
+  },
+  "/steel-frame-porto-belo": {
+    seoTitle: "Steel Frame em Porto Belo: Laje Seca e Drywall | OPPERMANN",
+    eyebrow: "Steel Frame em Porto Belo",
+    city: "Porto Belo",
+    title: "Steel Frame em Porto Belo para obras comerciais e industriais",
+    description:
+      "Steel frame, laje seca e drywall em Porto Belo. A OPPERMANN executa a sede comercial da ALL WERT, com 495 m² em Light Steel Frame.",
+    image: wertPiso,
+    intro:
+      "Em Porto Belo, a Oppermann executa a sede comercial da ALL WERT: 495 m² com estrutura em Light Steel Frame, laje seca e paredes em drywall, do projeto estrutural à montagem em obra.",
+    benefits: [
+      "Obra de referência de 495 m² em Porto Belo",
+      "Projeto estrutural e execução com a mesma empresa",
+      "Laje seca com instalações integradas à estrutura",
+      "Solução indicada para galpões, mezaninos e escritórios",
+      "Canteiro mais limpo e menor volume de entulho"
+    ],
+    services: [
+      "Estrutura em Light Steel Frame",
+      "Laje seca e mezaninos",
+      "Paredes e divisórias em drywall",
+      "Projeto e cálculo estrutural",
+      "Forros, pintura e acabamentos"
+    ],
+    gallery: [
+      { src: wertLaje01, alt: "Estrutura da laje seca em steel frame na sede ALL WERT, Porto Belo" },
+      { src: wertDrywall01, alt: "Estrutura metálica das paredes em drywall na sede ALL WERT" },
+      { src: wertEquipe, alt: "Equipe Oppermann montando paredes de drywall em Porto Belo" }
+    ]
+  },
+  "/steel-frame-bombinhas": {
+    seoTitle: "Steel Frame em Bombinhas: Coberturas e Ampliações | OPPERMANN",
+    eyebrow: "Steel Frame em Bombinhas",
+    city: "Bombinhas",
+    title: "Steel Frame em Bombinhas para coberturas e ampliações residenciais",
+    description:
+      "Coberturas, ampliações e fechamentos em steel frame em Bombinhas. Veja a laje coberta residencial concluída pela OPPERMANN com vista para o mar.",
+    image: bombCobertura,
+    intro:
+      "Em Bombinhas, a Oppermann concluiu uma laje coberta residencial em steel frame, com isolamento termoacústico e forro externo em chapa Glasroc. Uma forma leve de ganhar área útil sobre uma construção existente.",
+    benefits: [
+      "Obra residencial concluída em Bombinhas",
+      "Estrutura leve, indicada para ampliar construções existentes",
+      "Chapas próprias para área externa",
+      "Isolamento termoacústico integrado à cobertura",
+      "Montagem com pouca sujeira, ideal para casa já habitada"
+    ],
+    services: [
+      "Lajes cobertas e áreas gourmet",
+      "Ampliações e segundos pavimentos",
+      "Fechamentos externos em chapa cimentícia ou Glasroc",
+      "Forros internos e externos",
+      "Projeto e cálculo estrutural"
+    ],
+    gallery: [
+      { src: bombEstrutura02, alt: "Estrutura em steel frame de laje coberta com vista para o mar em Bombinhas" },
+      { src: bombEstrutura03, alt: "Treliças em steel frame da cobertura em Bombinhas" },
+      { src: bombForro01, alt: "Forro externo em chapa Glasroc em Bombinhas" }
+    ]
   }
 };
 
@@ -396,19 +538,6 @@ export function getServicePage(pathname) {
 }
 
 export function ServiceSeoPage({ page }) {
-  useEffect(() => {
-    document.title = `${page.eyebrow} | OPPERMANN Construção a Seco`;
-
-    const description = document.querySelector('meta[name="description"]');
-    if (description) description.setAttribute("content", page.description);
-
-    const keywords = document.querySelector('meta[name="keywords"]');
-    if (keywords) keywords.setAttribute("content", page.keywords);
-
-    const canonical = document.querySelector('link[rel="canonical"]');
-    if (canonical) canonical.setAttribute("href", `https://oppermannsteel.com.br${window.location.pathname}`);
-  }, [page]);
-
   return (
     <main className="service-seo-page">
       <section className="service-seo-hero">
@@ -421,8 +550,8 @@ export function ServiceSeoPage({ page }) {
               <a className="btn btn-primary" href={getWhatsAppUrl(`Olá, quero solicitar um orçamento de ${page.eyebrow}.`)} target="_blank" rel="noreferrer">
                 Solicitar orçamento
               </a>
-              <a className="btn btn-secondary" href="/portfolio#portfolio-completo">
-                Ver portfólio
+              <a className="btn btn-secondary" href={page.city ? "/projetos" : "/portfolio#portfolio-completo"}>
+                {page.city ? "Ver esta obra" : "Ver portfólio"}
               </a>
             </div>
           </div>
@@ -493,10 +622,12 @@ export function ServiceSeoPage({ page }) {
         </div>
       </section>
 
+      {page.faq && <Faq items={page.faq} />}
+
       <section className="section service-seo-region">
         <div className="container service-seo-region-panel">
           <span>Atendimento regional</span>
-          <h2>Atendemos Itapema e região com construção a seco de alto padrão.</h2>
+          <h2>Atendemos {page.city || "Itapema"} e região com construção a seco de alto padrão.</h2>
           <p>
             A {company.brandName} atende {company.regions}, com foco em qualidade de execução,
             organização de obra, acabamento profissional e comunicação clara com clientes,

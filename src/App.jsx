@@ -23,8 +23,8 @@ import { LegalPage, getLegalPage } from "./components/LegalPage.jsx";
 import { ObrigadoPage } from "./components/ObrigadoPage.jsx";
 import { NotFoundPage } from "./components/NotFoundPage.jsx";
 
-export default function App() {
-  const pathname = window.location.pathname.replace(/\/$/, "") || "/";
+export default function App({ pathname: rawPathname }) {
+  const pathname = rawPathname.replace(/\/$/, "") || "/";
   const isPortfolioPage = pathname === "/portfolio";
   const isContactPage = pathname === "/contato";
   const isProjetosPage = pathname === "/projetos";
@@ -38,7 +38,7 @@ export default function App() {
   return (
     <>
       {/* Estrutura principal da landing page institucional. */}
-      <Header />
+      <Header pathname={pathname} />
       {isObrigadoPage ? (
         <ObrigadoPage />
       ) : isPortfolioPage ? (

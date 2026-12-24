@@ -1,0 +1,13 @@
+import { StrictMode } from "react";
+import { renderToString } from "react-dom/server";
+import App from "./App.jsx";
+
+export { getSeo, routes, SITE_URL } from "./data/seo.js";
+
+export function render(pathname) {
+  return renderToString(
+    <StrictMode>
+      <App pathname={pathname} />
+    </StrictMode>
+  );
+}

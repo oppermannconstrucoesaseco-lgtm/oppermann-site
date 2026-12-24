@@ -1,17 +1,16 @@
-import { useEffect } from "react";
 import { getWhatsAppUrl } from "../utils/links.js";
 import "../styles/portfolio-complete.css";
-import portfolioCapa from "../assets/portfolio-original/portfolio-01-capa.jpg.png";
-import portfolioSobreNos from "../assets/portfolio-original/portfolio-02-sobre-nos.jpg.png";
-import portfolioMichel from "../assets/portfolio-original/portfolio-03-michel-oppermann.jpg.png";
-import portfolioDiferenciais from "../assets/portfolio-original/portfolio-04-diferenciais.jpg.png";
-import portfolioTrabalhos from "../assets/portfolio-original/portfolio-05-trabalhos-destaque.jpg.png";
-import portfolioDrywall from "../assets/portfolio-original/portfolio-06-drywall.jpg.png";
-import portfolioSteelFrame from "../assets/portfolio-original/portfolio-07-steel-frame.jpg.png";
-import portfolioForros from "../assets/portfolio-original/portfolio-08-forros.jpg.png";
-import portfolioPintura from "../assets/portfolio-original/portfolio-09-pintura.jpg.png";
-import portfolioBeneficios from "../assets/portfolio-original/portfolio-10-beneficios.jpg.png";
-import portfolioContato from "../assets/portfolio-original/portfolio-11-contato.jpg.png";
+import portfolioCapa from "../assets/portfolio-original/portfolio-01-capa.webp";
+import portfolioSobreNos from "../assets/portfolio-original/portfolio-02-sobre-nos.webp";
+import portfolioMichel from "../assets/portfolio-original/portfolio-03-michel-oppermann.webp";
+import portfolioDiferenciais from "../assets/portfolio-original/portfolio-04-diferenciais.webp";
+import portfolioTrabalhos from "../assets/portfolio-original/portfolio-05-trabalhos-destaque.webp";
+import portfolioDrywall from "../assets/portfolio-original/portfolio-06-drywall.webp";
+import portfolioSteelFrame from "../assets/portfolio-original/portfolio-07-steel-frame.webp";
+import portfolioForros from "../assets/portfolio-original/portfolio-08-forros.webp";
+import portfolioPintura from "../assets/portfolio-original/portfolio-09-pintura.webp";
+import portfolioBeneficios from "../assets/portfolio-original/portfolio-10-beneficios.webp";
+import portfolioContato from "../assets/portfolio-original/portfolio-11-contato.webp";
 
 const originalPortfolioPages = [
   { title: "Capa", image: portfolioCapa },
@@ -28,12 +27,6 @@ const originalPortfolioPages = [
 ];
 
 export function PortfolioPage() {
-  useEffect(() => {
-    document.title = "Portfólio Oppermann | Obras reais de alto padrão";
-    const canonical = document.querySelector('link[rel="canonical"]');
-    if (canonical) canonical.setAttribute("href", "https://oppermannsteel.com.br/portfolio");
-  }, []);
-
   return (
     <main className="portfolio-page">
       <section className="portfolio-hero">

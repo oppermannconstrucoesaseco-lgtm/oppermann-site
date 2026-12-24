@@ -1,4 +1,3 @@
-import { useEffect } from "react";
 import { getWhatsAppUrl } from "../utils/links.js";
 import "../styles/estudo.css";
 
@@ -48,14 +47,6 @@ const risks = [
 ];
 
 export function EstudoPage() {
-  useEffect(() => {
-    document.title = "Estudo Drywall × Alvenaria | OPPERMANN Construção a Seco";
-    const description = document.querySelector('meta[name="description"]');
-    if (description) description.setAttribute("content", "Estudo técnico de viabilidade: substituição de alvenaria por drywall em empreendimentos residenciais. Comparativo técnico, acústico e econômico com dados reais.");
-    const canonical = document.querySelector('link[rel="canonical"]');
-    if (canonical) canonical.setAttribute("href", "https://oppermannsteel.com.br/estudo-drywall-alvenaria");
-  }, []);
-
   return (
     <main className="estudo-page">
 

@@ -26,7 +26,17 @@ export function Footer() {
         </div>
         <div>
           <span>Serviços principais</span>
-          <p>{services.map((service) => service.title).join(" • ")}</p>
+          <p className="footer-links">
+            {services.map((service) => (
+              <a key={service.title} href={service.url}>{service.title}</a>
+            ))}
+          </p>
+          <span style={{ marginTop: "16px", display: "block" }}>Obras por cidade</span>
+          <p className="footer-links">
+            <a href="/drywall-balneario-camboriu">Drywall em Balneário Camboriú</a>
+            <a href="/steel-frame-porto-belo">Steel Frame em Porto Belo</a>
+            <a href="/steel-frame-bombinhas">Steel Frame em Bombinhas</a>
+          </p>
           <span style={{ marginTop: "16px", display: "block" }}>Conteúdo técnico</span>
           <p style={{ display: "flex", flexDirection: "column", gap: "4px" }}>
             <a href="/estudo-drywall-alvenaria" style={{ color: "var(--color-gold)", textDecoration: "none" }}>Estudo Drywall × Alvenaria</a>

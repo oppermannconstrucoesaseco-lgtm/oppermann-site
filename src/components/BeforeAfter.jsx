@@ -1,7 +1,7 @@
 import { getWhatsAppUrl } from "../utils/links.js";
 import { SectionTitle } from "./SectionTitle.jsx";
-import antes from "../assets/antes-depois-antes.jpg";
-import depois from "../assets/antes-depois-depois.jpg";
+import antes from "../assets/antes-depois-antes.webp";
+import depois from "../assets/antes-depois-depois.webp";
 
 export function BeforeAfter() {
   return (

@@ -1,5 +1,5 @@
-import heroImage from "../assets/hero-oppermann.jpg";
-import falkMascote from "../assets/falk-mascote-site.png";
+import heroImage from "../assets/hero-oppermann.webp";
+import falkMascote from "../assets/falk-mascote-site.webp";
 import { company } from "../data/siteContent.js";
 import { getWhatsAppUrl } from "../utils/links.js";
 
@@ -9,12 +9,12 @@ export function Hero() {
       <div className="hero-overlay" />
       <img className="hero-falk" src={falkMascote} alt="Falk, mascote da Oppermann" />
       <div className="hero-content">
-        <p className="hero-kicker">Construção a seco de alto padrão</p>
-        <h1>A nova era da construção começa aqui</h1>
+        <p className="hero-kicker">A nova era da construção começa aqui</p>
+        <h1>Steel frame e drywall de alto padrão no litoral de SC</h1>
         <p className="hero-subtitle">Mais rápido • mais limpo • mais eficiente</p>
         <p className="hero-text">
-          Soluções modernas em steel frame, drywall, revestimentos e pintura, com execução
-          técnica, qualidade e alto padrão.
+          Do projeto estrutural ao acabamento, executamos obras para construtoras, empresas e
+          residências em {company.regions}.
         </p>
         <div className="hero-actions">
           <a className="btn btn-primary" href="#contato">
@@ -30,12 +30,16 @@ export function Hero() {
       </div>
       <div className="hero-panel" aria-label="Indicadores da OPPERMANN">
         <div>
-          <strong>Execução técnica</strong>
-          <span>Planejamento, precisão e acabamento</span>
+          <strong>+200 obras</strong>
+          <span>executadas</span>
         </div>
         <div>
-          <strong>{company.regions}</strong>
-          <span>Atendimento regional</span>
+          <strong>+20 anos</strong>
+          <span>de experiência no setor</span>
+        </div>
+        <div>
+          <strong>{company.crea}</strong>
+          <span>registro profissional</span>
         </div>
       </div>
     </section>

@@ -1,9 +1,8 @@
-import { useEffect } from "react";
 import { company } from "../data/siteContent.js";
 import { getWhatsAppUrl } from "../utils/links.js";
 import "../styles/legal.css";
 
-const pages = {
+export const legalPages = {
   "/politica-de-privacidade": {
     title: "Política de Privacidade — Oppermann Construção a Seco",
     eyebrow: "Legal",
@@ -206,16 +205,7 @@ const pages = {
 };
 
 export function LegalPage({ pathname }) {
-  const page = pages[pathname];
-
-  useEffect(() => {
-    if (!page) return;
-    document.title = page.title;
-    const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) metaDesc.setAttribute("content", page.meta);
-    const canonical = document.querySelector('link[rel="canonical"]');
-    if (canonical) canonical.setAttribute("href", `https://oppermannsteel.com.br${pathname}`);
-  }, [page, pathname]);
+  const page = legalPages[pathname];
 
   if (!page) return null;
 
@@ -273,5 +263,5 @@ export function LegalPage({ pathname }) {
 }
 
 export function getLegalPage(pathname) {
-  return pages[pathname] ? pathname : null;
+  return legalPages[pathname] ? pathname : null;
 }
